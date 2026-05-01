@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-width="6.5">
+
+  <!-- L — Yellow -->
+  <path d="M18,8 L18,92 L82,92" stroke="#FFC107"/>
+
+  <!-- O — Magenta -->
+  <circle cx="138" cy="50" r="38" stroke="#E91E8C"/>
+
+  <!-- K — Orange vertical + two diagonals -->
+  <line x1="208" y1="8" x2="208" y2="92" stroke="#FF6D00"/>
+  <line x1="208" y1="50" x2="265" y2="8" stroke="#FF6D00" stroke-linecap="round"/>
+  <line x1="208" y1="50" x2="265" y2="92" stroke="#FF6D00" stroke-linecap="round"/>
+
+  <!-- A — Royal Blue triangle -->
+  <polygon points="282,92 320,8 358,92" stroke="#1565C0"/>
+
+  <!-- A — Green triangle -->
+  <polygon points="372,92 410,8 448,92" stroke="#2E7D32"/>
+
+</svg>
